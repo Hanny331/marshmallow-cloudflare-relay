@@ -7,7 +7,7 @@
     {
       "binding": "DB",
       "database_name": "marshmallow-relay-db",
-      "database_id": "BUIotY0OqMn0UF7lO9G2iqFNabV0CMFQ",
+      "database_id": "e45cf144-0e96-49be-be63-ad009afac55d",
       "migrations_dir": "migrations"
     }
   ],
